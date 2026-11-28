@@ -2,6 +2,11 @@
 
 Dated changes to this repo and to the fleet facts it depends on. Newest first. One line per change.
 
+## 2026-11-28
+- Weekly brain sync: recorded fleet changes from 2026-11-19 to 2026-11-28. Maya merged into Nova and Lark, Alfred folded into dr eggbot v2, the old Dr. Eggbot and Bookmarks retired, X bookmarks moved to Dewey (all 2026-11-20). Nova became marketing lead for both brands (2026-11-22). Bot-to-bot messaging cuts for the $100/mo plan (2026-11-21 and 2026-11-23). Chief stops relaying Linus and Blue updates and checks saved rules before instructing bots (2026-11-25). The weekly sync now merges on schedule (2026-11-25).
+
+Sources: Chief TEAM.md (2026-11-20 to 2026-11-26 sections); Chief memory 2026-11-20 to 2026-11-28; profile.json names on the box 2026-11-28.
+
 ## 2026-11-18
 - Fleet sync from the box: brain sync 2026-11-18 (Ryne asked 2026-11-18 12:00pm CT for the latest fleet info pushed to GitHub). First update since the 2026-11-06 wave2/wave3 export merge.
 - `bots/`: INSTRUCTIONS regenerated from profile.json ("Name / Title" names); new Chief agent id; new `bots/alfred/` and `bots/dewey/`; `bots/maverick/` removed (retired 2026-11-10); Chief, Penny and Midori ROUTINES updated (Monday memory tidy-up added; Numa dropped; Midori cold alert recorded as deleted).
