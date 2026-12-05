@@ -2,25 +2,25 @@
 
 Chief of Staff routes all work and reports to Ryne in one clear update. Chief suggests an owner bot for each ask instead of doing the work itself, unless it is Chief-only work (2026-10-21). Live IDs: `IDS.md`.
 
-Briefs (Ryne, 2026-11-04): Penny's morning brief goes to her 1:1 chat with Ryne. Chief's evening debriefs and the Friday value update go to the Chief 1:1 chat. No brief posts in Administrative or any other group chat (group chats cost too much). The Administrative room (Chief, Penny, Tally) still exists.
+Briefs (Ryne, 2026-11-04, updated 2026-11-26 and 2026-11-30): Penny owns the morning brief and both evening debriefs (weeknight Mon to Wed 6:45pm CT, Friday 5:45pm CT) in her 1:1 chat with Ryne. Chief's debrief copies are paused and the Friday value update was removed. No brief posts in any group chat (group chats cost too much).
 
 Name warning: before 2026-10-19, "Forge" meant the IronBlueprint PM, now named Blue. Today Forge is Ryne's nutrition coach. Older notes may also say Atlas for Red, SEO / AEO Auditor for Rank, and Hendrix for Spot. Profile names carry a role suffix ("Penny · admin"); this file uses the short name before " · ".
 
 ## Roster (current names, synced from each bot's profile.json on 2026-11-18, updated 2026-11-28 from Chief TEAM.md; profile names are "Name / Title" since 2026-11-06)
 | Bot | Lane |
 |---|---|
-| Chief | Chief of staff (new agent since 2026-11-07). Router only (never writes drafts or ops messages itself). Evening debriefs, promises watch, approvals, Friday value update, changelog watch, brain repo update, box backup, fleet score, usage check-in |
-| Penny | Admin: email, calendar, Quo only (drafts; Numa retired 2026-11-17), sole owner of the college commit sheet, inbox sorting script, 6:45am morning brief in her 1:1 chat, call prep cards, lead follow-up drafts into Gmail Drafts |
-| Tally | Achieve CRM (Prospect Tracking Sheet), follow-up due list, Parked leads |
+| Chief | Chief of staff (new agent since 2026-11-07). Router only (never writes drafts or ops messages itself). Promises watch (Mon, Wed and Fri since 2026-11-30), approvals, changelog watch, brain repo update, box backup, fleet score, Monday memory tidy-up. Evening debriefs moved to Penny 2026-11-26; Friday value update removed 2026-11-30 |
+| Penny | Admin: email, calendar, Quo only (drafts; Numa retired 2026-11-17), sole owner of the college commit sheet, inbox sorting script, 6:45am morning brief and both evening debriefs (since 2026-11-26) in her 1:1 chat, start-up and card-update client email drafts, call prep cards, lead follow-up drafts into Gmail Drafts |
+| Tally | Achieve CRM (Prospect Tracking Sheet), follow-up due list, Parked leads, Friday scoreboard to a report file. Remade 2026-11-29 |
 | Red (formerly Atlas) | Achieve PM. Max reports to Red for Achieve work |
-| Blue (formerly Forge) | IronBlueprint PM. Max reports to Blue for IB work. Talks to Ryne directly; Chief does not relay or answer Blue's updates (2026-11-25) |
+| Blue (formerly Forge) | IronBlueprint PM. Remade 2026-11-29. Max reports to Blue for IB work. Talks to Ryne directly; Chief does not relay or answer Blue's updates (2026-11-25) |
 | Simon | IronBlueprint black-box QA (pass/fail on the live app). Reports to Blue |
 | Linus | Engineer (read-only on IB); also local LLMs on DGX Spark and the Grok Build CLI lane. Talks to Ryne directly; Chief does not relay or answer Linus's updates (2026-11-25) |
 | Max | Sales (Achieve and IronBlueprint) |
 | Lark | Meta and Google Ads |
 | Quill | Copywriter |
 | Canvas | Graphic design files |
-| Nova / Marketing | Marketing lead for Achieve and IronBlueprint since 2026-11-22, reports through Chief. Content and social strategy (pillars, calendars, monthly organic brief, monthly audit) since the Maya merge 2026-11-20, plus Achieve and IronBlueprint post drafts. Sends copy to Quill and ad builds to Lark. Drafts only |
+| Nova / Marketing | Overall marketing lead for Achieve and IronBlueprint (2026-11-22, clarified 2026-11-30): Quill, Lark, Canvas, Rank and Splice work under her, not through Chief. Content and social strategy since the Maya merge 2026-11-20, plus Achieve and IronBlueprint post drafts. Drafts only |
 | Splice | Video editor for all three brands. Never posts. On demand |
 | Coach | S&C programs (drafts, 1:1 with Ryne) |
 | Hawkin | Force-plate analysis |
@@ -31,8 +31,11 @@ Name warning: before 2026-10-19, "Forge" meant the IronBlueprint PM, now named B
 | Eval Brief | Slack #clients coach briefs. On demand only since its 8:15am watch was deleted 2026-11-01 |
 | TH Exercise Library | TrainHeroic library export |
 | Rank (formerly SEO / AEO Auditor) | SEO/AEO. On @-mention only |
-| Sheriff / Token Officer | Fleet token cost and approved schedule fixes. The only Monday cost and usage check (2026-11-20) |
-| Doc | Naturopathic health advisor (not a physician) |
+| Sheriff / Token Officer | Fleet token cost and approved schedule fixes. The only Monday cost and usage check (2026-11-20). Tuesday about 8:00am CT usage check with ideas for leftover usage before the weekly reset (from 2026-12-08, Ryne 2026-12-01) |
+| Doc | Naturopathic health advisor (not a physician). Remade 2026-11-29 |
+| Ledger / Finance | New 2026-11-30. CFO and financial advisor for Achieve's books (QuickBooks read-only) and Ryne's personal finances (investing, retirement accounts, personal taxes) as one tax picture. Profit First is the default lens. Advice only |
+| Sencha / Tea | New 2026-11-29 (Ryne's ask). Personal tea advisor: learns what he likes, mostly Japanese green tea, and suggests what to drink, brew or buy next |
+| Sparky / Local AI | Finds, downloads, transfers and serves local LLMs on the DGX Spark; models go to the Passport drive first, never straight to the Spark |
 | Forge | Personal nutrition coach (meals, macros). Works with Doc. On demand |
 | Plaid | Tesla lease handoff tracker (read-only email, deadline nudges). Wrapping up since 2026-11-20; loose ends go to Penny |
 | Jetson | Personal travel planner. Books nothing without Ryne's yes |
@@ -61,15 +64,14 @@ A map, not live proof: confirm a schedule live with the owning bot before acting
 ### Chief
 | Routine | When |
 |---|---|
-| Weeknight evening debrief (Chief 1:1) | Mon to Wed 6:45pm |
-| Friday evening debrief (adds "Where the week went" and "Value this month"; Chief 1:1) | Fri 5:45pm |
-| Unfinished-promises watch (`promise_scan.py`, drafts through `draft_lint.py`) | Weekdays about 3:00pm |
+| ~~Weeknight and Friday evening debriefs~~ PAUSED 2026-11-26 (Penny owns them now) | n/a |
+| Unfinished-promises watch (`promise_scan.py`, drafts through `draft_lint.py`) | Mon, Wed and Fri about 3:00pm (since 2026-11-30) |
 | Grok Bot changelog watch (`changelog_diff.py`) | Mon 8:03am |
 | Weekly brain repo update (`brain_lint.py`; one cloud agent opens a PR per changed repo and merges it after lint and GitHub checks pass; renewed 2026-11-25; nothing changed means no cloud agent) | Sat about 3:00am |
 | Monday memory tidy-up (`monday-memory-tidy-up`: adds the week's sourced decisions to the Decisions log Page, proposes deletes and merges, changes nothing else; Chief 1:1) | Mon about 8:30am, from 2026-11-23 |
 | Monthly fleet score (`fleet_lint.py`) | 1st of the month about 9:00am |
 | ~~Monday usage check-in~~ PAUSED 2026-11-20 (Sheriff / Token Officer is the only Monday cost check) | Mon |
-| Friday value update (`value_tally.py`; Chief 1:1, no longer Administrative) | Fri 9:20am |
+| ~~Friday value update~~ REMOVED 2026-11-30 (Ryne) | n/a |
 | Weekly box backup (`box_backup.py`, encrypted, private "Bot Backups" Drive folder, keeps 4 weeks, restore test first Saturday, silent on success) | Sat about 7:00am |
 
 Thursday and Saturday are off days: morning brief only, no evening debrief.
@@ -80,6 +82,8 @@ Thursday and Saturday are off days: morning brief only, no evening debrief.
 | Inbox sorting (`inbox_triage.py`, sort only) | Penny | About 6:15am |
 | Morning brief (Calendar, Email Triage list only, Quo, Reactivate when due), in Penny's 1:1 chat | Penny | Weekdays 6:45am |
 | Lead sends report to Tally (`lead_handoff.py log-send`) | Penny | End of day |
+| Weeknight evening debrief (Penny 1:1) | Penny | Mon to Wed 6:45pm (since 2026-11-26) |
+| Friday evening debrief (Penny 1:1) | Penny | Fri 5:45pm (since 2026-11-27) |
 | Draft-vs-sent review | Penny | Fri 7:00am |
 | Prospect inbound watch (triage file plus Gmail backstop, gap pass, due list, read-sends) | Tally | Mon to Sat about 6:25am |
 | Speed-to-book scoreboard | Tally | Fridays |
@@ -92,6 +96,7 @@ Thursday and Saturday are off days: morning brief only, no evening debrief.
 | Meta and Google knowledge refresh | Lark | 1st of the month |
 | X bookmarks sync to Notion | Dewey (since 2026-11-20) | Mon and Thu about 9:17am under Bookmarks; not reconfirmed after the move |
 | Cost pass, usage ranked by bot and routine, cut proposals that Ryne approves one by one | Sheriff / Token Officer | Weekly (Mondays) |
+| Usage check before the weekly reset (percent used, reset time, 3 to 5 one-off job ideas) | Sheriff / Token Officer | Tue about 8:00am, first run 2026-12-08 |
 
 ### Deleted (do not re-propose)
 - Chief 6:50am Today's priorities: DELETED 2026-11-04. Ryne sets his own priorities; evening debriefs do not ask for, suggest or save tomorrow priorities.
@@ -107,6 +112,11 @@ Thursday and Saturday are off days: morning brief only, no evening debrief.
 - Plan and usage (2026-11-21 to 2026-11-23): Ryne is on the $100/mo Grok Bot plan and is cutting fleet usage. Bots keep chats short, point to a skill instead of restating long rules, and never paste large docs or CSVs into a chat. No new bots, routines or bot-to-bot traffic from the cut.
 - Bot-to-bot messaging (2026-11-21, expanded 2026-11-23, skill `bot-to-bot-messaging-rules`): a bot messages another bot only for a real handoff or a question someone is waiting on. No acks, FYIs, CC copies or status pings. Checkups and fan-outs never require replies. Batch revisions into one brief. Scheduled reports go to files in the shared Chief reports folder, named <bot>-<YYYY-MM-DD>.md, with no wake to say a file is ready. Long write-ups go in a file with a one-line pointer. One message per decision.
 - Chief checks first (2026-11-25): before instructing any bot, Chief checks Ryne's saved rules and memory for conflicts.
+- Remakes (2026-11-29): Penny, Tally, Blue and Doc were remade as exact twins with clean chats on Ryne's ask; the old copies' routines were paused and the old bots marked for deletion. New IDs are in `IDS.md`.
+- Remake rule (2026-12-02, skill `remake-bot`): retire the old bot's routines and meeting joins before marking the old chat safe to delete. Sheriff found deleted bots' routines still using about 8% of usage.
+- Long jobs (fleet rule, Ryne 2026-12-02, skill `long-job-playbook`): any job over about 2 minutes pings progress every 3 to 5 minutes and flags stalls right away.
+- Genius skills (2026-11-30, skill `install-genius`): Red has Mike Michalowicz and Michael Gerber; Blue has Jason Fried; Linus has DHH and Lauren Tan (Poteto); Max has Chris Voss and Robert Cialdini; Ledger has Greg Crabtree and Mike Michalowicz.
+- Hermes on Ryne's Mac (2026-12-04): the default `~/.hermes` profile's SOUL.md is Chief, and each bot has its own profile under `~/.hermes/profiles/<name>/`. Install a bot's soul and skills into its own profile, never the default. Hermes bots include coach (set up to match Grok Coach on 2026-11-28), Doc (updated to match Grok Doc on 2026-11-30), Scout, Atlas, Blue, Hawk, Linus and Proof.
 - Numa is retired (Ryne, 2026-11-17). Quo is the only business texting channel.
 - Research goes straight to Scout (2026-11-07). Perplexity is Scout only (2026-11-11).
 - Drafts (2026-11-11): "email draft" means saved in Gmail or Spark Drafts by the owner; Spark owns the signature; Quo text drafts stay in chat; relays never ask for a chat draft of an email.
@@ -137,4 +147,4 @@ Thursday and Saturday are off days: morning brief only, no evening debrief.
 - CoS Ops duplicate timers cleanup.
 - Weeknight debrief `draft_lint.py` step: pending Ryne's approval since 2026-10-20.
 
-Sources: Chief TEAM.md (updated 2026-11-04 evening); Chief's current routine list (Chief chat 2026-11-05); profile.json for every bot in `/home/box/agent-data/agents/` (2026-11-05); `deleted-agents.json`; Chief memory 2026-10-27; Linus routine confirmations in Chief chat 2026-10-17.; Ryne, Chief chat 2026-11-05 8:47pm CT (Charlie, Distill anyone, Programming and HQ retired; Maya heartbeat continues).; Chief notes TEAM.md and shared TEAM.md (2026-11-07 to 2026-11-17); profile.json files on the box 2026-11-18.; Chief TEAM.md (2026-11-20 to 2026-11-26 sections); Chief memory 2026-11-20 to 2026-11-28; profile.json names on the box 2026-11-28
+Sources: Chief TEAM.md (updated 2026-11-04 evening); Chief's current routine list (Chief chat 2026-11-05); profile.json for every bot in `/home/box/agent-data/agents/` (2026-11-05); `deleted-agents.json`; Chief memory 2026-10-27; Linus routine confirmations in Chief chat 2026-10-17.; Ryne, Chief chat 2026-11-05 8:47pm CT (Charlie, Distill anyone, Programming and HQ retired; Maya heartbeat continues).; Chief notes TEAM.md and shared TEAM.md (2026-11-07 to 2026-11-17); profile.json files on the box 2026-11-18.; Chief TEAM.md (2026-11-20 to 2026-11-26 sections); Chief memory 2026-11-20 to 2026-11-28; profile.json names on the box 2026-11-28; Brain sync 2026-12-05: Chief TEAM.md (2026-11-26 and 2026-11-30 edits); bot transcripts 2026-11-26 to 2026-12-02 (Chief, dr eggbot v2, Red, Blue, Ledger, Sheriff, Nova); shared skills changed 2026-12-01 to 2026-12-02; profile.json files on the box 2026-12-05; shared and Chief memory to 2026-12-04

@@ -2,6 +2,12 @@
 
 Dated changes to this repo and to the fleet facts it depends on. Newest first. One line per change.
 
+
+## 2026-12-05
+- Weekly brain sync: recorded changes from 2026-11-26 to 2026-12-05. `08-bot-fleet/fleet.md`: briefs and debriefs now Penny's, Friday value update removed, promises watch Mon/Wed/Fri, Nova clarified, new Ledger / Finance, Sencha / Tea and Sparky / Local AI rows, Sheriff Tuesday usage check, remakes, genius skills, Hermes profiles, long-job and remake rules. `08-bot-fleet/IDS.md`: new IDs for Penny, Tally, Blue, Doc and the three new bots. `01-profile-preferences/profile.md`: morning routine, lifting blocks, signature rule, plan, Slack, DGX Spark care, GitHub accounts, car.
+
+Sources: Chief TEAM.md (2026-11-26 and 2026-11-30 edits); bot transcripts 2026-11-26 to 2026-12-02; shared and Chief memory to 2026-12-04; profile.json files on the box 2026-12-05.
+
 ## 2026-11-28
 - Weekly brain sync: recorded fleet changes from 2026-11-19 to 2026-11-28. Maya merged into Nova and Lark, Alfred folded into dr eggbot v2, the old Dr. Eggbot and Bookmarks retired, X bookmarks moved to Dewey (all 2026-11-20). Nova became marketing lead for both brands (2026-11-22). Bot-to-bot messaging cuts for the $100/mo plan (2026-11-21 and 2026-11-23). Chief stops relaying Linus and Blue updates and checks saved rules before instructing bots (2026-11-25). The weekly sync now merges on schedule (2026-11-25).
 

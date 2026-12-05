@@ -14,6 +14,8 @@ One place for every live ID Ryne Gioviano's Grok Bot fleet needs. Built Saturday
 
 **Updated Wednesday 2026-11-18 (fleet sync, Ryne asked 2026-11-18):** new Chief `88d94ba3-a54b-42c5-99a1-2b85c442eea6` since 2026-11-07 (old Chief `ad6690d7` retired). Maverick retired 2026-11-10 (folder deleted). Midori now runs as `905a74fc-f051-47a9-8701-7bacd3e9d039` (old `0e8c74eb` folder gone; remake date not recorded). Added Alfred, Dewey and Metric rows. Numa retired 2026-11-17 (Quo only). Profile names are "Name / Title" since 2026-11-06.
 
+**Updated Saturday 2026-12-05 (weekly brain sync):** remade 2026-11-29 on Ryne's ask (old copies' routines paused, old bots marked for deletion): Penny is now `9e951ce2-fce7-4149-969d-7fcdf360fae6` (old `163cd8df`, deleted), Tally `ac1066e3-f96f-4ef1-b4c0-d9ccd9bbff95` (old `5d07e236`), Blue `0dd1fd18-a9b2-47d1-b301-de737f471c93` (old `cceeaf4d`), Doc `c7b54565-d4db-4727-a44c-fd3860f6b04d` (old `4fe8ab9a`). New bots: Ledger / Finance `868873ac-c6b0-42a8-94d6-e04c935e6369` (2026-11-30), Sencha / Tea `ccfee3ce-6888-4ec1-aef1-7748e4db6413` (2026-11-29), Sparky / Local AI `9fca3667-8d46-4abf-bd37-76090cf6c2e0`. The rows below still show the old IDs for the four remade bots; use the IDs in this note. Source: profile.json folders on the box 2026-12-05 and dr eggbot v2 transcript 2026-11-29.
+
 **Name warning:** before 2026-10-19, "Forge" meant the IronBlueprint PM, now named Blue (`cceeaf4d`). Today Forge is Ryne's nutrition coach (`2b406f18`). Older notes and sources cited below may still say Forge for Blue or Atlas for Red.
 
 **Rules for this file**
